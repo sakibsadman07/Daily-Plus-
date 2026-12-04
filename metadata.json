@@ -1,0 +1,6 @@
+{
+  "name": "Daily Plus",
+  "description": "Offline-first daily routine planner, optional Namaz prayer tracker, Pomodoro timer with fullscreen landscape clock, weekly stats, and deep customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

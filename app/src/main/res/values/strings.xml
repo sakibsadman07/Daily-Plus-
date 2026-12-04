@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Daily Plus</string>
+    <string name="app_tagline">Plan. Pray. Focus.</string>
+    <string name="offline_ready">Offline ready</string>
+    <string name="notif_channel_tasks">Routine Tasks</string>
+    <string name="notif_channel_prayers">Prayer Times</string>
+    <string name="notif_channel_pomodoro">Pomodoro Timer</string>
+</resources>
